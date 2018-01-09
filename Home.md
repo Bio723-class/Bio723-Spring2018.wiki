@@ -1,0 +1,23 @@
+
+## Course information
+
+* [[Instructor and TA]]
+* [[Office Hours]]
+* [[Texts]]
+* [[Learning Objectives]]
+* [[Syllabus]]
+* [[Grading]]
+* [[Expectations and Policies]]
+
+
+## R Cheat Sheets
+
+The folks who develop R Studio provide a number of very useful [R related Cheat Sheets](https://www.rstudio.com/resources/cheatsheets/) to help you recall useful functions.  I'm going to highlight the most useful ones here:
+
+* [ggplot2 Cheat Sheet](https://github.com/rstudio/cheatsheets/raw/master/data-visualization-2.1.pdf)
+* [dplyr Cheat Sheet](https://github.com/rstudio/cheatsheets/raw/master/data-transformation.pdf)
+* [R Markdown Cheat Sheet](https://github.com/rstudio/cheatsheets/raw/master/rmarkdown-2.0.pdf)
+
+## Lecture notes
+
+* [[Lecture 0: Getting started with R]]
