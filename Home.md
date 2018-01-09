@@ -20,4 +20,4 @@ The folks who develop R Studio provide a number of very useful [R related Cheat 
 
 ## Lecture notes
 
-* [[Lecture 0: Getting started with R]]
+* [Lecture 0: Getting started with R](https://bio723-class.github.io/Bio723-Spring2018/getting-started-R.html)
