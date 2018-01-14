@@ -8,5 +8,5 @@
 
 * Develop a geometric intuition, based on linear algebra, for common multivariate statistical methods such as regression, principal components analysis, multidimensional scaling, etc.
 
-* Learn basic computer programming concepts that will allow you to develop computational pipelines and carry out novel data analyses of biological data
+* Learn basic computer programming concepts that will allow you to develop computational pipelines and carry out novel analyses of biological data
 
