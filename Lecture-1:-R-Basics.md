@@ -14,6 +14,6 @@
 * In-class Assignment 01 [[preview](https://bio723-class.github.io/Bio723-Spring2018/01-in-class-assignments.html),[notebook](https://github.com/Bio723-class/Bio723-Spring2018/raw/master/assignments/01-in-class.Rmd)] -- due 18 January 2018 at 9:00am.
 
 
-## Readings
+## Homework
 
   - Read Chapters 1-3 in the ["R for Data Science"](http://r4ds.had.co.nz/index.html) online textbook.
