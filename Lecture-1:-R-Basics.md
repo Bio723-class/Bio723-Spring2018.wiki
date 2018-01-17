@@ -12,5 +12,4 @@
 
 ## Readings
 
-  - Read the Preface and "Section 3: Data Visualization" in the "R for Data Science" online textbook.
-
+  - Read Chapters 1-3 in the ["R for Data Science"](http://r4ds.had.co.nz/index.html) online textbook.
