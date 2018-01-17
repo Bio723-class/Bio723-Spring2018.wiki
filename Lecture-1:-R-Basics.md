@@ -1,5 +1,13 @@
 ## Learning goals checklist for this class session
 
+* Learn how to install and load R packages
+* Learn the basic numerical, logical, and character data types in R
+* Learn about R vectors and how to index and manipulate them
+* Learn how to create, index, and manipulate lists and data frames in R
+* Learn how to create R Markdown Notebooks
+* Learn how to execute code chunks in an R Notebook
+* Learn how to "knit" an R Notebook to generate HTML output
+
 
 ## In class activities
 
