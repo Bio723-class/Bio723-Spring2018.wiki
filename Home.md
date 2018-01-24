@@ -3,8 +3,8 @@
 
 * [[Instructor and TA]]
 * [[Office Hours]]
-* [[Texts]]
 * [[Learning Objectives]]
+* [[Texts]]
 * [[Syllabus]]
 * [[Grading]]
 * [[Expectations and Policies]]
