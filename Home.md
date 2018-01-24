@@ -22,6 +22,6 @@ The folks who develop R Studio provide a number of very useful [R related Cheat 
 
 [Bio 723 Course Notes](https://bio723-class.github.io/Bio723-book/index.html)
 
-* [Lecture 0: Getting started with R](https://bio723-class.github.io/Bio723-Spring2018/getting-started-R.html)
+* [Lecture 0: Getting started with R](https://bio723-class.github.io/Bio723-book/getting-started-with-r.html)
 * [[Lecture 1: R Basics]]
 * [[Lecture 2: Introduction to ggplot2]]
