@@ -11,9 +11,9 @@
 
 ## In class activities
 
-* [Installing and Loading R Packages](https://bio723-class.github.io/Bio723-Spring2018/01-installing-packages.html)
-* [R Basics: Data Types and Data Structures](https://bio723-class.github.io/Bio723-Spring2018/01-r-basics-data-types-data-structures.html)
-* [Introduction to R Markdown and R Notebooks](https://bio723-class.github.io/Bio723-Spring2018/01-intro-r-markdown.html)
+* [Installing and Loading R Packages](https://bio723-class.github.io/Bio723-book/getting-started-with-r.html#packages)
+* [R Basics: Data Types and Data Structures](https://bio723-class.github.io/Bio723-book/r-basics-data-types-and-data-structures.html)
+* [Introduction to R Markdown and R Notebooks](https://bio723-class.github.io/Bio723-book/r-markdown-and-r-notebooks.html)
 
 ## In-class assignment
 
