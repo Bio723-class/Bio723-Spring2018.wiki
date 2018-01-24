@@ -13,8 +13,9 @@
 
 ## In-class assignment
 
-**Recommendation**: When downloading R markdown notebooks such as the in-class assignments and problem sets, right click in your browser and choose "Download linked file" (or equivalent). If your browser changes the `.Rmd` extension on the notebook (often to `.txt`), make sure  to correct it.
+**Assignment Submission**: Be sure to submit your assignment via Sakai, as an R Markdown file.
 
+* 
 
 
 ## Homework
