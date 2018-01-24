@@ -10,7 +10,9 @@ The following book is optional but **HIGHLY RECOMMENDED**:
 
 ### Statistics
 
-* Sokal, R. R. and F. J. Rohlf. 2011. Biometry. W. H. Freeman. Freeman or Whitlock, M. C. and Schluter, D. 2014. The Analysis of Biological Data, W. H. Freeman.
+* Basic biostats:
+   * Sokal, R. R. and F. J. Rohlf. 2011. Biometry. W. H. Freeman. 
+   * Whitlock, M. C. and Schluter, D. 2014. The Analysis of Biological Data, W. H. Freeman.
 
 * Krzanowski, W. J. 2003. Principles of multivariate analysis. Oxford University Press.
 
