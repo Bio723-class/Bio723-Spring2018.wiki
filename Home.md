@@ -26,3 +26,4 @@ The folks who develop R Studio provide a number of very useful [R related Cheat 
 * [[Lecture 1: R Basics]]
 * [[Lecture 2: Introduction to ggplot2]]
 * [[Lecture 3: Introduction to dplyr]]
+* [[Lecture 4: Data wrangling with tidyr]]
