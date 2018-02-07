@@ -21,4 +21,4 @@
 
 ## Homework
 
-  - Read Chapters 7 and 9-12 in the ["R for Data Science"](http://r4ds.had.co.nz/index.html) online textbook.
+  - Read Chapters 14, 15, 19, 21 in the ["R for Data Science"](http://r4ds.had.co.nz/index.html) online textbook.
