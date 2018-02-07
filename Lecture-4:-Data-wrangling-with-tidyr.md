@@ -13,7 +13,7 @@
 
 **Assignment Submission**: Be sure to submit your assignment via Sakai, as an R Markdown file.
 
-* [Assignment 04](https://bio723-class.github.io/Bio723-Spring2018/03-in-class.html), due 02 February 2018 by 9:00am.
+* [Assignment 04](https://bio723-class.github.io/Bio723-Spring2018/03-in-class.html), due 09 February 2018 by 9:00am.
 
 
 ## Homework
