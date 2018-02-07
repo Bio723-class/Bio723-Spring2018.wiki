@@ -3,6 +3,9 @@
 * Learn how to use functions from the tidyr and dplyrs packages to turn messy data into "tidy data"
 * Learn how to create several different types of visualizations for time series data
 
+## Slides
+
+* [Data wrangling overview](https://github.com/Bio723-class/Bio723-Spring2018/raw/master/slides/slides-data-wrangling.pdf)
 
 ## In class activities
 
