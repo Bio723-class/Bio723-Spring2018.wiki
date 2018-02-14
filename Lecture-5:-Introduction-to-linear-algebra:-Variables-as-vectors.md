@@ -9,7 +9,7 @@
 
 ## In class activities
 
-* [Bio 723 Course Notes: Data wrangling](https://bio723-class.github.io/Bio723-book/data-wrangling.html)
+* [Bio 723 Course Notes: Functions and vector operations](https://bio723-class.github.io/Bio723-book/functions-and-vectors.html)
 
 
 ## In-class assignment
