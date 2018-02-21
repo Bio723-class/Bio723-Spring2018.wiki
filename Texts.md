@@ -11,6 +11,7 @@ The following book is optional but **HIGHLY RECOMMENDED**:
 ### Statistics
 
 * Basic biostats:
+   * [Nature Methods, Points of Significance](http://www.nature.com/collections/qghhqm/pointsofsignificance)
    * Sokal, R. R. and F. J. Rohlf. 2011. Biometry. W. H. Freeman. 
    * Whitlock, M. C. and Schluter, D. 2014. The Analysis of Biological Data, W. H. Freeman.
 
