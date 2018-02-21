@@ -28,3 +28,4 @@ The folks who develop R Studio provide a number of very useful [R related Cheat 
 * [[Lecture 3: Introduction to dplyr]]
 * [[Lecture 4: Data wrangling with tidyr]]
 * [[Lecture 5: Introduction to linear algebra: Variables as vectors]]
+* [[Lecture 6: Bivariate regression]]
