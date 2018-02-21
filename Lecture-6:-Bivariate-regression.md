@@ -5,7 +5,7 @@
 
 ## Slides
 
-* [Data as vectors](https://github.com/Bio723-class/Bio723-Spring2018/raw/master/slides/slides-intro-vectors.pdf)
+* [Bivariate regression as projection](https://github.com/Bio723-class/Bio723-Spring2018/raw/master/slides/vector-approach-regression/slides-vector-approach-regression-ANOVA.pdf)
 
 ## In class activities
 
