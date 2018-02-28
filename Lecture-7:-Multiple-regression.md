@@ -29,9 +29,4 @@
 
 ## Readings
 
-- Wickens, T. D. The Geometry of multivariate statistics. --  Chapter 3. [Optional but **highly recommended**]
-- For reviews on basic concepts of regression and ANOVA see:
-  - [Nature Methods, Points of Significance: Simple linear regerssion](https://www.nature.com/articles/nmeth.3627) 
-  - [Nature Methods, Points of Significance: t-tests](https://www.nature.com/articles/nmeth.2858) 
-  - [Nature Methods, Points of Significance: ANOVA](https://www.nature.com/articles/nmeth.3005) 
-  - [Bio 304: ANOVA](https://bio304-class.github.io/bio304-fall2017/ANOVA.html)
+- Wickens, T. D. The Geometry of multivariate statistics. --  Chapter 4. [Optional but **highly recommended**]
