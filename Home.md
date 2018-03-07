@@ -30,3 +30,4 @@ The folks who develop R Studio provide a number of very useful [R related Cheat 
 * [[Lecture 5: Introduction to linear algebra: Variables as vectors]]
 * [[Lecture 6: Bivariate regression]]
 * [[Lecture 7: Multiple regression]]
+* [[Lecture 8: Principal Components Analysis]]
