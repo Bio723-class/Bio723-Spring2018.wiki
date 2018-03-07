@@ -1,6 +1,6 @@
 ## Learning goals checklist for this class session
-* Build a geometric understanding of multiple regression in vector terms
-* Learn to carry out and interpret multiple regression analyses
+* Build a geometric understanding of principal components analysis
+* Learn how to carry out and interepret PCA in R
 
 
 ## Slides
