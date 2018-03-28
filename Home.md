@@ -32,3 +32,4 @@ The folks who develop R Studio provide a number of very useful [R related Cheat 
 * [[Lecture 7: Multiple regression]]
 * [[Lecture 8: Principal Components Analysis]]
 * [[Lecture 9: Simulating sampling distributions]]
+* [[Lecture 11: Simulating confidence intervals]]
