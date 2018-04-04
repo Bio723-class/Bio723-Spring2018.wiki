@@ -4,7 +4,7 @@
 
 ## Slides
 
-* [Randomization, Jackknife, and Bootstrap](https://github.com/Bio723-class/Bio723-Spring2018/raw/master/slides/randomization-jackknife-bootstrap/slides-randomization.pdf)
+* [Randomization, Jackknife, and Bootstrap](https://github.com/Bio723-class/Bio723-Spring2018/raw/master/slides/randomization-jackknife-bootstrap/slides-resampling-methods.pdf)
 
 ## In class activities
 
