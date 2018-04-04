@@ -10,7 +10,9 @@
 
 * [Bio 723 Course Notes: Randomization, Jackknife, and Bootstrap](https://bio723-class.github.io/Bio723-book/randomization-jackknife-and-bootstrap.html)
 
-
 ## In-class assignment
 
-* XXXX
+**Assignment Submission**: Be sure to submit your assignment via Sakai, as an R Markdown file.
+
+* [Assignment 11](https://bio723-class.github.io/Bio723-Spring2018/11-in-class.html), due 06 April 2018 by 9:00am.
+
