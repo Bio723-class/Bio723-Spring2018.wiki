@@ -35,3 +35,4 @@ The folks who develop R Studio provide a number of very useful [R related Cheat 
 * [[Lecture 10: Simulating confidence intervals]]
 * [[Lecture 11: Randomization, jackknife and bootstrap]]
 * [[Lecture 12: ANOVA]]
+* [[Lecture 13: Canonical Variates Analysis]]
