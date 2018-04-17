@@ -19,7 +19,6 @@
 
 ## Recommended readings
 
-*  Macleod, N. Paleomath 101, Groups II. Paleontological Association Newsletter, Issue 64. [MacLeod Groups II](http://palaeomath.palass.org/downloads/GroupsII.pdf)
+*  Macleod, N. Paleomath 101, Groups II. Paleontological Association Newsletter, Issue 64. [MacLeod Groups II](https://www.palass.org/publications/newsletter/palaeomath-101/palaeomath-part-11-groups-ii)
 
 * N. A. Campbell and William R. Atchley. 1981. The Geometry of Canonical Variate Analysis. Systematic Zoology, 30(3): 268-280. http://www.jstor.org/stable/2413249
-
