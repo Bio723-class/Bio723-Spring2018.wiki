@@ -16,3 +16,10 @@
 **Assignment Submission**: Be sure to submit your assignment via Sakai, as an R Markdown file.
 
 * [Assignment 13](https://bio723-class.github.io/Bio723-Spring2018/13-in-class.html), due 20 April 2018 by 9:00am.
+
+## Recommended readings
+
+*  * Macleod, N. Paleomath 101, Groups II. Paleontological Association Newsletter, Issue 64. [MacLeod Groups II](http://palaeomath.palass.org/downloads/GroupsII.pdf)
+
+* N. A. Campbell and William R. Atchley. 1981. The Geometry of Canonical Variate Analysis. Systematic Zoology, 30(3): 268-280. http://www.jstor.org/stable/2413249
+
