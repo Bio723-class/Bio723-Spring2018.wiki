@@ -36,3 +36,13 @@ The folks who develop R Studio provide a number of very useful [R related Cheat 
 * [[Lecture 11: Randomization, jackknife and bootstrap]]
 * [[Lecture 12: ANOVA]]
 * [[Lecture 13: Canonical Variates Analysis]]
+
+## Topics of interest not covered in Spring 2018
+
+ Here are some additional topics of interest that were covered in Bio 723 when it was last offered in 2014, that we didn't have an opportunity to discuss in Spring 2018.  While we covered fewer topics in 2018, we were more in depth in our explorations.  Note that the previous course offering used both Python and R, so some of the examples will not be "plug-and-play" compatible with our approach this semester.  However, the slides and examples can still be used to learn the key concepts.
+
+* [Singular Valued Decomposition](https://github.com/pmagwene/Bio723/wiki/Class-Session-8)
+* [Hierarchical clustering](https://github.com/pmagwene/Bio723/wiki/Class-Session-10)
+* [Density based clustering](https://github.com/pmagwene/Bio723/wiki/Class-Session-11)
+* [Bioinformatics pipelines using the Unix command line](https://github.com/pmagwene/Bio723/wiki/Class-Session-12)
+
