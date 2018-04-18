@@ -5,11 +5,11 @@
 
 ## Slides
 
-* [Canonical Variates Analysis](https://github.com/Bio723-class/Bio723-Spring2018/raw/master/slides/slides-CVA.pdf)
+* [Canonical Variates Analysis](https://github.com/Bio723-class/Bio723-Spring2018/raw/master/slides/slides-discriminant-analysis.pdf)
 
 ## In class activities
 
-* [Bio 723 Course Notes: Canonical Variates Analysis](https://bio723-class.github.io/Bio723-book/cva.html)
+* [Bio 723 Course Notes: Canonical Variates Analysis](https://bio723-class.github.io/Bio723-book/canonical-variates-analysis.html)
 
 ## In-class assignment
 
